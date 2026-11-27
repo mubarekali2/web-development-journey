@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- 1. Basic HTML Structure -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Complete HTML practice course" />
+    <title>Complete HTML Main Course</title>
+  </head>
+
+  <body>
+    <!-- 2. HEADINGS AND PARAGRAPHS -->
+    <h1>HTML Complete Main Course</h1>
+    <h2>Heading Level 2</h2>
+    <h3>Heading Level 3</h3>
+    <h4>Heading Level 4</h4>
+    <h5>Heading Level 5</h5>
+    <h6>Heading Level 6</h6>
+
+    <p>This is a paragraph.</p>
+    <p>This is another paragraph.</p>
+    <br />
+    <hr />
+
+    <!-- 3. TEXT FORMATTING -->
+    <h2>Text Formatting</h2>
+
+    <b>Bold text</b><br />
+    <strong>Important text</strong><br />
+    <i>Italic text</i><br />
+    <em>Emphasized text</em><br />
+    <u>Underlined text</u><br />
+    <mark>Highlighted text</mark><br />
+    <small>Small text</small><br />
+    <del>Deleted text</del><br />
+    <ins>Inserted text</ins><br />
+    H<sub>2</sub>O<br />
+    X<sup>2</sup>
+
+    <hr />
+
+    <!-- 4. LINKS -->
+    <h2>HTML Links</h2>
+
+    <a href="https://www.google.com">Google</a><br />
+    <a href="https://www.youtube.com" target="_blank"> YouTube </a><br />
+    <a href="mailto:example@gmail.com">Send Email</a><br />
+    <a href="tel:+251900000000">Call Us</a><br />
+    <a href="#contact">Go to Contact Section</a>
+
+    <hr />
+
+    <!-- 5. IMAGES -->
+    <h2>HTML Images</h2>
+
+    <img src="profile.jpg" alt="My Profile Image" width="200" height="200" />
+
+    <hr />
+
+    <!-- 6. LISTS -->
+    <h2>HTML Lists</h2>
+
+    <h3>Unordered List</h3>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+
+    <h3>Ordered List</h3>
+    <ol>
+      <li>Learn HTML</li>
+      <li>Learn CSS</li>
+      <li>Learn JavaScript</li>
+    </ol>
+
+    <h3>Description List</h3>
+    <dl>
+      <dt>HTML</dt>
+      <dd>HyperText Markup Language</dd>
+
+      <dt>CSS</dt>
+      <dd>Cascading Style Sheets</dd>
+    </dl>
+
+    <hr />
+
+    <!-- 7. TABLES -->
+    <h2>HTML Tables</h2>
+
+    <table border="1">
+      <caption>
+        Student Information
+      </caption>
+
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Department</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Ali</td>
+          <td>Software Engineering</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Ahmed</td>
+          <td>Computer Science</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td colspan="3">Total Students: 2</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <h3>Colspan and Rowspan</h3>
+
+    <table border="1">
+      <tr>
+        <th colspan="2">Student Details</th>
+      </tr>
+      <tr>
+        <td rowspan="2">Ali</td>
+        <td>HTML</td>
+      </tr>
+      <tr>
+        <td>CSS</td>
+      </tr>
+    </table>
+
+    <hr />
+
+    <!-- 8. HTML FORMS -->
+    <h2>Registration Form</h2>
+
+    <form action="#" method="post">
+      <label for="fullname">Full Name:</label>
+      <input
+        type="text"
+        id="fullname"
+        name="fullname"
+        placeholder="Enter name"
+        required
+      />
+      <br /><br />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter email" />
+      <br /><br />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" />
+      <br /><br />
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" />
+      <br /><br />
+
+      <label for="date">Date:</label>
+      <input type="date" id="date" name="date" />
+      <br /><br />
+
+      <label for="time">Time:</label>
+      <input type="time" id="time" name="time" />
+      <br /><br />
+
+      <label for="color">Choose Color:</label>
+      <input type="color" id="color" name="color" />
+      <br /><br />
+
+      <label for="file">Upload File:</label>
+      <input type="file" id="file" name="file" />
+      <br /><br />
+
+      <label>Gender:</label>
+      <input type="radio" name="gender" value="male" /> Male
+      <input type="radio" name="gender" value="female" /> Female <br /><br />
+
+      <label>Skills:</label>
+      <input type="checkbox" name="skills" value="html" /> HTML
+      <input type="checkbox" name="skills" value="css" /> CSS
+      <input type="checkbox" name="skills" value="js" /> JavaScript <br /><br />
+
+      <label for="country">Country:</label>
+      <select id="country" name="country">
+        <option value="">Select Country</option>
+        <option value="ethiopia">Ethiopia</option>
+        <option value="kenya">Kenya</option>
+        <option value="somalia">Somalia</option>
+      </select>
+      <br /><br />
+
+      <label for="message">Message:</label><br />
+      <textarea
+        id="message"
+        name="message"
+        rows="5"
+        cols="30"
+        placeholder="Write message"
+      ></textarea>
+      <br /><br />
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+
+    <hr />
+
+    <!-- 9. SEMANTIC ELEMENTS -->
+    <h2>Semantic HTML</h2>
+
+    <header>
+      <h3>Website Header</h3>
+    </header>
+
+    <nav>
+      <a href="#home">Home</a> | <a href="#about">About</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section id="home">
+        <h3>Home Section</h3>
+        <p>Welcome to my website.</p>
+      </section>
+
+      <article>
+        <h3>My Article</h3>
+        <p>This is an article example.</p>
+      </article>
+
+      <aside>
+        <p>This is additional information.</p>
+      </aside>
+    </main>
+
+    <footer>
+      <p>Website Footer</p>
+    </footer>
+
+    <hr />
+
+    <!-- 10. DIV AND SPAN -->
+    <h2>Div and Span</h2>
+
+    <div>
+      <h3>Student Information</h3>
+      <p>Name: Ali</p>
+    </div>
+
+    <p>
+      I am learning
+      <span>HTML</span> today.
+    </p>
+
+    <hr />
+
+    <!-- 11. AUDIO AND VIDEO -->
+    <h2>Audio and Video</h2>
+
+    <audio controls>
+      <source src="music.mp3" type="audio/mpeg" />
+      Your browser does not support audio.
+    </audio>
+
+    <br /><br />
+
+    <video controls width="400">
+      <source src="video.mp4" type="video/mp4" />
+      Your browser does not support video.
+    </video>
+
+    <hr />
+
+    <!-- 12. IFRAME -->
+    <h2>HTML Iframe</h2>
+
+    <iframe
+      src="https://www.example.com"
+      width="400"
+      height="250"
+      title="Example Website"
+    >
+    </iframe>
+
+    <hr />
+
+    <!-- 13. HTML SPECIAL CHARACTERS -->
+    <h2>Special Characters</h2>
+
+    <p>Less than: &lt;</p>
+    <p>Greater than: &gt;</p>
+    <p>Ampersand: &amp;</p>
+    <p>Copyright: &copy;</p>
+    <p>Registered: &reg;</p>
+    <p>Non-breaking space: Hello&nbsp;World</p>
+
+    <hr />
+
+    <!-- 14. GLOBAL ATTRIBUTES -->
+    <h2>Global Attributes</h2>
+
+    <p id="unique">This element has an ID.</p>
+    <p class="description">This element has a class.</p>
+    <p title="Extra information">Move your mouse here.</p>
+    <p hidden>This paragraph is hidden.</p>
+
+    <input type="text" placeholder="Autofocus example" autofocus />
+
+    <hr />
+
+    <!-- 15. HTML DETAILS AND SUMMARY -->
+    <h2>Details and Summary</h2>
+
+    <details>
+      <summary>What is HTML?</summary>
+      <p>HTML is HyperText Markup Language.</p>
+    </details>
+
+    <hr />
+
+    <!-- 16. PROGRESS AND METER -->
+    <h2>Progress and Meter</h2>
+
+    <label for="progress">Course Progress:</label>
+    <progress id="progress" value="70" max="100"></progress>
+
+    <br /><br />
+
+    <label for="score">Student Score:</label>
+    <meter id="score" value="80" min="0" max="100"></meter>
+
+    <hr />
+
+    <!-- 17. HTML COMMENTS -->
+    <!-- This is an HTML comment. -->
+
+    <!-- 18. FINAL PROJECT: PERSONAL PORTFOLIO -->
+    <h1 id="about">My Personal Portfolio</h1>
+
+    <header>
+      <h2>Mubarek Ali</h2>
+      <p>Software Engineering Student</p>
+    </header>
+
+    <nav>
+      <a href="#about">About</a> | <a href="#skills">Skills</a> |
+      <a href="#education">Education</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section>
+        <h2>About Me</h2>
+        <img src="profile.jpg" alt="My Profile" width="150" />
+        <p>Hello! I am a Software Engineering student.</p>
+        <p>I enjoy learning web development and programming.</p>
+      </section>
+
+      <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </section>
+
+      <section id="education">
+        <h2>My Education</h2>
+
+        <table border="1">
+          <tr>
+            <th>University</th>
+            <th>Department</th>
+          </tr>
+          <tr>
+            <td>Wollo University</td>
+            <td>Software Engineering</td>
+          </tr>
+        </table>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+          <label for="contact-name">Name:</label>
+          <input type="text" id="contact-name" required />
+          <br /><br />
+
+          <label for="contact-email">Email:</label>
+          <input type="email" id="contact-email" required />
+          <br /><br />
+
+          <label for="contact-message">Message:</label>
+          <textarea id="contact-message"></textarea>
+          <br /><br />
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Mubarek Ali. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>

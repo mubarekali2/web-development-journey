@@ -1,0 +1,111 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Student Registration Form</title>
+  </head>
+  <body>
+    <fieldset>
+      <h2 align="center">Student Registration Form</h2>
+
+      <form>
+        <table>
+          <!-- First Row -->
+          <tr>
+            <td>
+              <label for="fullname">Full Name</label><br />
+              <input type="text" id="fullname" name="fullname" required />
+            </td>
+
+            <td>
+              <label for="email">Email Address</label><br />
+              <input type="email" id="email" name="email" required />
+            </td>
+          </tr>
+
+          <br />
+
+          <!-- Second Row -->
+          <tr>
+            <td>
+              <label for="studentid">Student ID</label><br />
+              <input type="text" id="studentid" name="studentid" required />
+            </td>
+
+            <td>
+              <label for="phone">Phone Number</label><br />
+              <input type="tel" id="phone" name="phone" required />
+            </td>
+          </tr>
+
+          <!-- Third Row -->
+          <tr>
+            <td>
+              <strong>Department</strong><br />
+
+              <input type="checkbox" id="se" name="department" value="SE" />
+              <label for="se">Software Engineering</label>
+              <br />
+
+              <input type="checkbox" id="cs" name="department" value="CS" />
+              <label for="cs">Computer Science</label>
+            </td>
+
+            <td>
+              <label for="year">Year of Study (Dropdown)</label>
+              <br />
+
+              <select id="year" name="year" required>
+                <option value="">Select Year</option>
+                <option value="I">Year I</option>
+                <option value="II">Year II</option>
+                <option value="III">Year III</option>
+                <option value="IV">Year IV</option>
+              </select>
+            </td>
+          </tr>
+
+          <!-- Fourth Row -->
+          <tr>
+            <td colspan="2">
+              <strong>Gender</strong><br />
+
+              <input type="radio" id="male" name="gender" value="Male" />
+              <label for="male">Male</label>
+
+              <input type="radio" id="female" name="gender" value="Female" />
+              <label for="female">Female</label>
+
+              <input type="radio" id="other" name="gender" value="Other" />
+              <label for="other">Other</label>
+            </td>
+          </tr>
+
+          <!-- Fifth Row -->
+          <tr>
+            <td colspan="2">
+              <label for="comments">
+                <strong>Additional Comments</strong>
+              </label>
+              <br />
+
+              <textarea
+                id="comments"
+                name="comments"
+                rows="4"
+                cols="60"
+                placeholder="Write your comments here..."
+              ></textarea>
+            </td>
+          </tr>
+
+          <!-- Submit Button -->
+          <tr>
+            <td colspan="2" align="center">
+              <button type="submit">Register</button>
+            </td>
+          </tr>
+        </table>
+      </form>
+    </fieldset>
+  </body>
+</html>
